@@ -1,0 +1,32 @@
+Election game, N = 2, M = 10
+Payoff matrix a_ij = g_A(i, j) - 50  (rows: RP at i, columns: CP at j)
+[[  0. -40. -35. -30. -25. -20. -15. -10.  -5.   0.]
+ [ 40.   0. -30. -25. -20. -15. -10.  -5.   0.   5.]
+ [ 35.  30.   0. -20. -15. -10.  -5.   0.   5.  10.]
+ [ 30.  25.  20.   0. -10.  -5.   0.   5.  10.  15.]
+ [ 25.  20.  15.  10.   0.   0.   5.  10.  15.  20.]
+ [ 20.  15.  10.   5.   0.   0.  10.  15.  20.  25.]
+ [ 15.  10.   5.   0.  -5. -10.   0.  20.  25.  30.]
+ [ 10.   5.   0.  -5. -10. -15. -20.   0.  30.  35.]
+ [  5.   0.  -5. -10. -15. -20. -25. -30.   0.  40.]
+ [  0.  -5. -10. -15. -20. -25. -30. -35. -40.   0.]]
+
+1. Repeated removal of dominated strategies (slide 16)
+  order = lowest-first  : surviving rows [6], columns [6]
+  order = highest-first : surviving rows [5], columns [5]
+  order = simultaneous  : surviving rows [5, 6], columns [5, 6]
+  (Compare the three orders: does the result depend on the order of removal?  Cf. Prop. 2.14 of the notes.)
+
+2. Security strategies (slides 20-23)
+  alpha_i = min_j a_ij : (-40.000, -30.000, -20.000, -10.000, 0.000, 0.000, -10.000, -20.000, -30.000, -40.000)
+  beta_j  = max_i a_ij : (40.000, 30.000, 20.000, 10.000, 0.000, 0.000, 10.000, 20.000, 30.000, 40.000)
+  max_i alpha_i = 0.000,  min_j beta_j = 0.000
+  pure Nash equilibria (alpha_i* = beta_j*): [(5, 5), (5, 6), (6, 5), (6, 6)]
+
+3. Mixed strategies by linear programming (slides 36, 38)
+  CP LP: q* = (0.000, 0.000, 0.000, 0.000, 1.000, 0.000, 0.000, 0.000, 0.000, 0.000),  V_CP = 0.000000
+  RP LP: p* = (0.000, 0.000, 0.000, 0.000, 1.000, 0.000, 0.000, 0.000, 0.000, 0.000),  V_RP = 0.000000
+  (The solver returns ONE optimal vertex; other optimal strategies may exist.)
+
+4. Minimax theorem (slide 39)
+  V_RP = V_CP ?  True   value of the game (vote share of A) = 50.000

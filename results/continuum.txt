@@ -1,0 +1,27 @@
+PART A: exact continuous payoffs
+ Uniform voters on [0, 1]:
+  N = 2, both at the median              (0.5, 0.5): best deviation gain = +0.0000  -> EQUILIBRIUM
+  N = 3, spread out                      (0.25, 0.5, 0.75): best deviation gain = +12.5000  -> not an equilibrium  (candidate 3 moves to 0.5000)
+  N = 4, pairs at the quartiles          (0.25, 0.25, 0.75, 0.75): best deviation gain = +0.0000  -> EQUILIBRIUM
+  N = 5, (1/6, 1/6, 1/2, 5/6, 5/6)       (0.1667, 0.1667, 0.5, 0.8333, 0.8333): best deviation gain = +0.0000  -> EQUILIBRIUM
+ Normal voters N(0, 1):
+  N = 2, both at the median              (0.0, 0.0): best deviation gain = +0.0000  -> EQUILIBRIUM
+  N = 4, pairs at the quartiles          (-0.6745, -0.6745, 0.6745, 0.6745): best deviation gain = +1.4068  -> not an equilibrium  (candidate 1 moves to 0.0000)
+  (Add your own candidate profiles here, e.g. for N = 3 or 5.)
+
+PART B: discretised spectra, number of pure equilibria
+  uniform N = 2: M = [10, 20, 30, 40] -> [3, 3, 3, 3] equilibria
+  uniform N = 3: M = [10, 20, 30, 40] -> [0, 0, 0, 0] equilibria
+  uniform N = 4: M = [10, 20, 30, 40] -> [3, 4, 3, 4] equilibria
+  normal  N = 2: M = [10, 20, 30, 40] -> [3, 3, 3, 3] equilibria
+  normal  N = 3: M = [10, 20, 30, 40] -> [0, 0, 0, 0] equilibria
+  normal  N = 4: M = [10, 20, 30, 40] -> [1, 0, 0, 0] equilibria
+
+PART C: bimodal voters (two normal peaks a distance d apart), M = 20 bins on [-d/2-3, d/2+3]
+  d = 0: equilibria for N = 2, 3, 4: [3, 0, 0]
+  d = 1: equilibria for N = 2, 3, 4: [3, 0, 0]
+  d = 2: equilibria for N = 2, 3, 4: [3, 0, 1]
+  d = 3: equilibria for N = 2, 3, 4: [3, 0, 1]
+  d = 4: equilibria for N = 2, 3, 4: [3, 0, 1]
+  d = 5: equilibria for N = 2, 3, 4: [3, 0, 1]
+  d = 6: equilibria for N = 2, 3, 4: [3, 0, 1]
